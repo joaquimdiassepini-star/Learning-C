@@ -60,14 +60,12 @@ int main(){
     
     if(isOline){
         printf("You are On-line\n");
-    } 
-    else {
+    } else {
         printf("You are off-line\n");
     }
     if(isStudent){
         printf("You are a student\n");
-    } 
-    else {
+    } else {
         printf("You are not a student\n");
     }
     if(forSale){
