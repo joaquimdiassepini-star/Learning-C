@@ -44,10 +44,9 @@ int main(){
     float price5 = 1.50;
     float price6 = -100;
 
-    printf("%+.2f\n", price4);
-    printf("%+.2f\n", price5);
-    printf("%+.2f\n", price6);
-   
+    printf("%+7.2f\n", price4);
+    printf("%+7.2f\n", price5);
+    printf("%+7.2f\n", price6);
 
     return 0;
 }
