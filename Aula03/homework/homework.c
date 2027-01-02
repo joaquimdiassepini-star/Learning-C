@@ -10,5 +10,4 @@ int main() {
     printf("%sxD\n", name);
     printf("%+2d SIZX SEVEZDXC", age);
 
-
 }
